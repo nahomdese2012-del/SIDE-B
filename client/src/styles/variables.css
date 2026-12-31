@@ -1,0 +1,16 @@
+
+:root {
+  font-family: "Georgia", serif;
+
+  --paper: #d2c4a9;
+  --paper-light: #dfd3bc;
+  --paper-dark: #b8a58a;
+  --ink: #403a32;
+  --muted: #766b5b;
+  --wine: #69483f;
+  --olive: #77765a;
+  --line: rgba(64, 58, 50, 0.25);
+
+  --font-display: "Georgia", serif;
+  --font-body: Arial, sans-serif;
+}
